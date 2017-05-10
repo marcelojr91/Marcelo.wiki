@@ -4,8 +4,8 @@
 ## CADASTROS
 
 
-1. [Cadastrar Aluno](Cadastrar Aluno)
-2. [Cadastrar Responsável](Cadastrar Responsável)
+1. 
+2. (Cadastrar Re[Cadastrar Aluno](Cadastrar Aluno)sponsável)
 3. [Cadastrar Professor](Cadastrar Professor)
 4. [Cadastrar Disciplina](Cadastrar Disciplina)
 5. [Cadastrar Turma](Cadastrar Turma)
