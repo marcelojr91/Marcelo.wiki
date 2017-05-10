@@ -19,17 +19,17 @@
 3. [Digitar Notas das Avaliações](https://github.com/marcelojr91/Marcelo/wiki/Digitar-Notas-das-Avaliações)
 4. [Notas dos Trabalhos](https://github.com/marcelojr91/Marcelo/wiki/Notas-dos-Trabalhos)
 5. [Consultar Notas](https://github.com/marcelojr91/Marcelo/wiki/Consultar-Notas)
-6. [Consultar Agenda das Avaliações](https://github.com/marcelojr91/Marcelo/wiki/Consultar-Agenda-das-Avaliacoes)
-7. [Agendar Avaliação](https://github.com/marcelojr91/Marcelo/wiki/Agendar-Avaliacao)
+6. [Consultar Agenda das Avaliações](https://github.com/marcelojr91/Marcelo/wiki/Consultar-Agenda-das-Avaliações)
+7. [Agendar Avaliação](https://github.com/marcelojr91/Marcelo/wiki/Agendar-Avaliação)
 
 
 ## FINANCEIRO
 
 
 1. [Gerar Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Gerar-Mensalidade)
-2. [Imprimir Carnê](https://github.com/marcelojr91/Marcelo/wiki/Imprimir-Carne)
-3. [Enviar Carnê por Email](https://github.com/marcelojr91/Marcelo/wiki/Enviar-Carne-por-Email)
-4. [Consolidar Extrato Bancário](https://github.com/marcelojr91/Marcelo/wiki/Consolidar-Extrato-Bancario)
+2. [Imprimir Carnê](https://github.com/marcelojr91/Marcelo/wiki/Imprimir-Carnê)
+3. [Enviar Carnê por Email](https://github.com/marcelojr91/Marcelo/wiki/Enviar-Carnê-por-Email)
+4. [Consolidar Extrato Bancário](https://github.com/marcelojr91/Marcelo/wiki/Consolidar-Extrato-Bancário)
 5. [Cancelar Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Cancelar-Mensalidade)
 6. [Efetuar Pagamento de Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Efetuar-Pagamento-de-Mensalidade)
 
