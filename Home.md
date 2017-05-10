@@ -4,7 +4,7 @@
 ## CADASTROS
 
 
-1. [Cadastrar Turma](https://github.com/marcelojr91/Marcelo/wiki/Cadastrar-Turma)
+1. [Cadastrar Turma](https://github.com/marcelojr91/Marcelo/wiki/Cadastrar-professor)
 2. (Cadastrar Re[Cadastrar Aluno](Cadastrar Aluno)sponsável)
 3. [Cadastrar Professor](Cadastrar Professor)
 4. [Cadastrar Disciplina](Cadastrar Disciplina)
