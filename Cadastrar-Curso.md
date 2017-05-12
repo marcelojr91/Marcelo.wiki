@@ -11,7 +11,7 @@ Efetuar o cadastro de cursos no sistema.
 
 ## PRE CONDIÇÕES
 1. [Cadastro de Disciplina](Cadastrar-Disciplina).
-2. [Cadastro de Curso](Cadastrar-Curso).
+
 
 ### FLUXO PRINCIPAL
 1. Usuario acessa o cadastro de cursos.
