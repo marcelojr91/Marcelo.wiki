@@ -10,7 +10,7 @@ Efetuar o cadastro de alunos no sistema
 1. Secretário
 
 ## PRE CONDIÇÕES
-1. [Cadastro de curso](Cadastro-de-curso).
+1. [Cadastro de curso](Cadastrar-curso).
 2. Cadastro de disciplina.
 3. Cadastro de Turma.
 
