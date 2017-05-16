@@ -10,9 +10,9 @@ Efetuar o cadastro de alunos no sistema
 1. Secretário
 
 ## PRE CONDIÇÕES
-1. [Cadastro de curso](Cadastrar-curso).
-2. Cadastro de disciplina.
-3. Cadastro de Turma.
+1. [Curso](Cadastrar-curso).
+2. [Disciplina](cadastrar-curso).
+3. [Turma](Cadastrar-turma).
 
 ### FLUXO PRINCIPAL
 1. Usuario acessa o cadastro de turmas.
