@@ -33,4 +33,13 @@
 5. [Cancelar Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Cancelar-Mensalidade)
 6. [Efetuar Pagamento de Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Efetuar-Pagamento-de-Mensalidade)
 7. [Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento).
+8. [Negociar Mensalidades em Atraso](Negociar-Mensalidades-em-Atraso).
+9. [Consultar Extrato Financeiro](Consultar-Extrato-Financeiro).
 
+
+## RELATÓRIOS
+
+1. [Ficha Financeira do Aluno](Ficha-Financeira-do-Aluno).
+2. [Ficha Acadêmica do Aluno](Ficha-Acadêmica-do-Aluno).
+3. [Relação de Alunos por Turma](Relação-de-Alunos-por-Turma).
+4. [Extrato Financeiro de Mensalidades](Extrato-Financeiro-de-Mensalidades).
