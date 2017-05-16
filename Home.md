@@ -32,4 +32,5 @@
 4. [Consolidar Extrato Bancário](https://github.com/marcelojr91/Marcelo/wiki/Consolidar-Extrato-Bancário)
 5. [Cancelar Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Cancelar-Mensalidade)
 6. [Efetuar Pagamento de Mensalidade](https://github.com/marcelojr91/Marcelo/wiki/Efetuar-Pagamento-de-Mensalidade)
+7. [Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento).
 
