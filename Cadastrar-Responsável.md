@@ -8,7 +8,7 @@ Efetuar o cadastro do Responsável financeiro do acadêmico.
 1. Secretário.
 
 ### PRE CONDIÇÕES
-1. [Aluno](Cadastro-Aluno).
+1. [Aluno](Cadastrar-Aluno).
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
