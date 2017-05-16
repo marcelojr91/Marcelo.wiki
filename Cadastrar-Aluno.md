@@ -15,18 +15,18 @@ Efetuar o cadastro de alunos no sistema
 3. [Turma](Cadastrar-turma).
 
 ### FLUXO PRINCIPAL
-1. Usuario acessa o cadastro de turmas.
-2. Sistema exibe as turmas já cadastradas.
-3. Usuário seleciona opção "Incluir"
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA
+1. Usuario acessa o cadastro de alunos.
+2. Sistema exibe os alunos já cadastrados.
+3. Usuário seleciona opção "Incluir".
+4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA.
 5. Usuário preenche os dados solicitados.
 6. Sistema cadastra nova turma de acordo com as regras: RN1, RN2.
-7 Sistema exibe mensagem de sucesso "Turma salva com sucesso"
+7 Sistema exibe mensagem de sucesso "Aluno salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
-**(Nome da turma duplicado)**
+**(Nome/CPF de aluno duplicado)**
 1. Sistema valida regra de negócio RN1.
-2. Sistema exibe mensagem "Já existe turma com o mesmo nome".
+2. Sistema exibe mensagem "Já existe aluno com o mesmo nome/CPF".
 
 **(Curso/Ano/Disciplina duplicado)**
 1. Sistema valida regra de negócio RN2.
@@ -41,7 +41,7 @@ Efetuar o cadastro de alunos no sistema
 5. ANO LETIVO
 
 ### REGRAS DE NEGÓCIO
-**(RN1)** (Validar o nome da turma)
-- O sistema não deve permitir o cadastro de turma com um nome já existente.
-**(RN2)** (Validar a duplicidade de curso/ano/disciplina)
+**(RN1)** (Validar o nome/CPF do Aluno).
+- O sistema não deve permitir o cadastro de Aluno com um nome/CPF já existente.
+**(RN2)** (Validar a duplicidade de curso/ano/disciplina).
 - O sistema deve permitir cadastro de uma unica turma por ano para disciplina e curso.
