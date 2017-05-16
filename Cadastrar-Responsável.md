@@ -1,18 +1,14 @@
-# Cadastrar Responsável.
-
 ### NOME 
 Cadastrar Responsável.
 
 ### DESCRIÇÃO
-{descrição}
+Efetuar o cadastro do Responsável financeiro do acadêmico.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretário.
 
-## PRE CONDIÇÕES
-1. {pre condição 1}
+### PRE CONDIÇÕES
+1. [Aluno](Cadastro-Aluno).
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
