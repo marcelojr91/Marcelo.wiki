@@ -1,17 +1,14 @@
-# TITULO
-
 ### NOME 
-{nome}
+Cadastrar Professor.
+
 ### DESCRIÇÃO
-{descrição}
+Efetuar o cadastro dos Professores no sistema.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretário.
 
 ## PRE CONDIÇÕES
-1. {pre condição 1}
+1. [Disciplinas](Cadastrar-Disciplinas).
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
