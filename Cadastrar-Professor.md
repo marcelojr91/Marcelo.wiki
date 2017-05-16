@@ -8,7 +8,7 @@ Efetuar o cadastro dos Professores no sistema.
 1. Secretário.
 
 ## PRE CONDIÇÕES
-1. [Disciplinas](Cadastrar-Disciplinas).
+1. [Disciplinas](Cadastrar-Disciplina).
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
