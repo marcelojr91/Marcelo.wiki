@@ -1,5 +1,4 @@
-### NOME 
-Cadastrar Responsável.
+# Cadastrar Responsável
 
 ### DESCRIÇÃO
 Efetuar o cadastro do Responsável financeiro do acadêmico.
