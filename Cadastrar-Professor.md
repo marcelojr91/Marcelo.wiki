@@ -1,4 +1,4 @@
-# Cadastrar Professor.
+# Cadastrar Professor
 
 ### DESCRIÇÃO
 Efetuar o cadastro dos Professores no sistema.
