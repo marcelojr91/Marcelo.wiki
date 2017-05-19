@@ -1,17 +1,15 @@
-# TITULO
+# Enturmar Aluno
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+Efetuar a enturmação do aluno na turma.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretário.
 
 ## PRE CONDIÇÕES
-1. {pre condição 1}
+1. [Aluno.](Cadastrar-Aluno)
+2. [Turma.](Cadastrar-Turma)
+3. [Disciplinas.](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
