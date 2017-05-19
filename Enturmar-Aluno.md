@@ -12,21 +12,29 @@ Efetuar a enturmação do aluno na turma.
 3. [Disciplinas.](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
-1. {passo 1}
-2. {passo 2}
-3. {passo 3}
+1. Usuário acessa o cadastro de turmas.
+2. Sistema exibe as turmas já cadastradas.
+3. Usuário seleciona opção "Enturmar Aluno".
+4. Sistema exibe a tela de cadastro de Alunos.
+5. Usuário seleciona o Aluno desejado.
+6. Sistema cadastra o Aluno na nova turma de acordo com a regra: RN1.
+7. Sistema exibe mensagem de sucesso "Aluno enturmado com sucesso".
 
 ### FLUXOS ALTERNATIVOS
-**(Fluxo alternativo 1)
-1. {passo 1}
-2. {passo 2}
-3. {passo 3}
+ **(Aluno já enturmado)**
+ 1. Sistema valida regra de negócio RN1.
+ 2. Sistema exibe mensagem "Aluno já está enturmado em uma turma".
+
 
 ### ESTRUTURA DE DADOS
-**(Estrutura 1)
-1. {campo 1}
-2. {campo 2}
-3. {campo 3}
+**ENTURMAR ALUNO**
+1. ALUNO
+2. RESPONSAVEL ACADEMICO.
+3. TURNO.
+4. CURSO.
+5. DISCIPLINAS.
+6. ANO LETIVO.
 
-### REGRAS DE NEGÓCIO
-(RN1)(Regra de negócio 1)
+ ### REGRAS DE NEGÓCIO
+ **(RN1)** (Validar enturmação do aluno)
+- O sistema deve permitir enturmar o Aluno em uma unica turma por ano para disciplina e curso.
