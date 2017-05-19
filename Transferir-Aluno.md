@@ -29,9 +29,9 @@ Efetuar a transferência do aluno para outra turma.
  1. Sistema valida regra de negócio RN1.
  2. Sistema exibe mensagem "Já existe turma com o mesmo nome".
  
--**(Curso/Ano/Disciplina duplicado)**
--1. Sistema valida regra de negócio RN2.
--2. Sistema exibe mensagem "Já existe curso/ano/disciplina cadastrado".
+**(Curso/Ano/Disciplina duplicado)**
+1. Sistema valida regra de negócio RN2.
+2. Sistema exibe mensagem "Já existe curso/ano/disciplina cadastrado".
 
 ### ESTRUTURA DE DADOS
 **TURMA**
