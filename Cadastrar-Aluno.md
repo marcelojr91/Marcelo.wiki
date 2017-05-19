@@ -1,5 +1,4 @@
-### NOME 
-Cadastrar Aluno.
+# Cadastrar Aluno.
 
 ### DESCRIÇÃO
 Efetuar o cadastro de alunos no sistema.
@@ -7,7 +6,7 @@ Efetuar o cadastro de alunos no sistema.
 ### ATORES
 1. Secretário.
 
-## PRE CONDIÇÕES
+### PRE CONDIÇÕES
 1. [Turma](Cadastrar-turma).
 
 ### FLUXO PRINCIPAL
