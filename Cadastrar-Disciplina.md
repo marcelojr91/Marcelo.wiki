@@ -15,7 +15,7 @@ Efetuar o cadastro de disciplinas no sistema.
 3. Usuário seleciona opção "Incluir".
 4. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, TURNO, CURSO.
 5. Usuário preenche os dados solicitados.
-6. Sistema cadastra nova turma de acordo com as regras: RN1, RN2.
+6. Sistema cadastra nova turma de acordo com a regra: RN1.
 7 Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
