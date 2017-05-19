@@ -1,4 +1,4 @@
-# Cadastrar Aluno.
+# Cadastrar Aluno
 
 ### DESCRIÇÃO
 Efetuar o cadastro de alunos no sistema.
