@@ -1,7 +1,4 @@
-# TITULO
-
-### NOME 
-Cadastrar Turma
+# Cadastrar Turma
 
 ### DESCRIÇÃO
 Efetuar o cadastro de turmas no sistema
@@ -9,12 +6,12 @@ Efetuar o cadastro de turmas no sistema
 ### ATORES
 1. Secretário
 
-## PRE CONDIÇÕES
-1. Cadastro de curso.
-2. Cadastro de disciplina.
+### PRE CONDIÇÕES
+1. [Professor](Cadastrar-Professor).
+2. [Disciplina](Cadastrar-Disciplina).
 
 ### FLUXO PRINCIPAL
-1. Usuario acessa o cadastro de turmas.
+1. Usuário acessa o cadastro de turmas.
 2. Sistema exibe as turmas já cadastradas.
 3. Usuário seleciona opção "Incluir"
 4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA
