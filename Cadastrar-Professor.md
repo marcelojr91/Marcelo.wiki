@@ -16,7 +16,7 @@ Efetuar o cadastro dos Professores no sistema.
 4. Sistema exibe a tela de cadastro de Professores, com os seguintes campos: NOME,ÁREA DE FORMAÇÃO, IDADE, CPF, ENDEREÇO, SEXO.
 5. Usuário preenche os dados solicitados.
 6. Sistema cadastra novo Professor de acordo com a regra: RN1.
-7 Sistema exibe mensagem de sucesso "Professor salvo com sucesso".
+7. Sistema exibe mensagem de sucesso "Professor salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 **(Nome e CPF de Professor duplicado)**
