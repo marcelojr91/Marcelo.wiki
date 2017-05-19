@@ -17,7 +17,7 @@ Efetuar o cadastro de turmas no sistema
 4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA.
 5. Usuário preenche os dados solicitados.
 6. Sistema cadastra nova turma de acordo com as regras: RN1, RN2.
-7 Sistema exibe mensagem de sucesso "Turma salva com sucesso".
+7. Sistema exibe mensagem de sucesso "Turma salva com sucesso".
 
 ### FLUXOS ALTERNATIVOS
  **(Nome da turma duplicado)**
