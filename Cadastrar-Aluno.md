@@ -31,6 +31,7 @@ Efetuar o cadastro de alunos no sistema.
 3. CPF.
 4. ENDEREÇO.
 5. SEXO.
+6. MATRICULA.
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** (Validar o Nome e CPF do Aluno).
