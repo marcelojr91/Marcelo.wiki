@@ -6,10 +6,9 @@ Efetuar a enturmação do aluno na turma.
 ### ATORES
 1. Secretário.
 
-## PRE CONDIÇÕES
+### PRE CONDIÇÕES
 1. [Aluno.](Cadastrar-Aluno)
 2. [Turma.](Cadastrar-Turma)
-3. [Disciplinas.](Cadastrar-Disciplina)
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o cadastro de turmas.
