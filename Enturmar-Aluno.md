@@ -18,6 +18,7 @@ Efetuar a enturmação do aluno na turma.
 5. Usuário seleciona o Aluno desejado.
 6. Sistema cadastra o Aluno na nova turma de acordo com as regras: RN1, RN2.
 7. Sistema exibe mensagem de sucesso "Aluno enturmado com sucesso".
+8. Sistema atualiza o total de alunos 
 
 ### FLUXOS ALTERNATIVOS
  **(Aluno já enturmado)**
@@ -33,7 +34,7 @@ Efetuar a enturmação do aluno na turma.
 1. ALUNO
 2. RESPONSÁVEL ACADÊMICO.
 3. TURNO.
-4. CURSO.
+4. TURMA.
 5. DISCIPLINAS.
 6. ANO LETIVO.
 
