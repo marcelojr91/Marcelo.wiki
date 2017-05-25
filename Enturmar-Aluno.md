@@ -16,7 +16,7 @@ Efetuar a enturmação do aluno na turma.
 3. Usuário seleciona opção "Enturmar Aluno".
 4. Sistema exibe a tela de cadastro de Alunos.
 5. Usuário seleciona o Aluno desejado.
-6. Sistema cadastra o Aluno na nova turma de acordo com a regra: RN1.
+6. Sistema cadastra o Aluno na nova turma de acordo com as regras: RN1, RN2.
 7. Sistema exibe mensagem de sucesso "Aluno enturmado com sucesso".
 
 ### FLUXOS ALTERNATIVOS
@@ -24,11 +24,14 @@ Efetuar a enturmação do aluno na turma.
  1. Sistema valida regra de negócio RN1.
  2. Sistema exibe mensagem "Aluno já está enturmado em uma turma".
 
+**(Limite Máximo de Alunos Ultrapassados)**
+1. Sistema valida regra de negócio RN2.
+2. Sistema exibe mensagem "Numeros de alunos ultrapassado, Enturmação Cancelada!".
 
 ### ESTRUTURA DE DADOS
 **ENTURMAR ALUNO**
 1. ALUNO
-2. RESPONSAVEL ACADEMICO.
+2. RESPONSÁVEL ACADÊMICO.
 3. TURNO.
 4. CURSO.
 5. DISCIPLINAS.
@@ -37,3 +40,6 @@ Efetuar a enturmação do aluno na turma.
  ### REGRAS DE NEGÓCIO
  **(RN1)** (Validar enturmação do aluno)
 - O sistema deve permitir enturmar o Aluno em uma unica turma por ano para disciplina e curso.
+
+**(RN2)** (Validar número de alunos)
+- O sistema não deve permitir enturmar o Aluno em uma turma cuja capacidade de 50 alunos já esteja completa. 
