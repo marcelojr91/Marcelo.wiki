@@ -19,9 +19,14 @@ Efetuar a transferência do aluno para outra turma.
 5. Usuário seleciona o Aluno desejado.
 6. Sistema exibe menu com opções: Cancelar Matrícula, Transferir Aluno, Efetuar envio de Carnê Por E-mail, Imprimir Mensalidades.
 7. Usuário seleciona a opção "Transferir Aluno".
+8. Sistema exibe a seguinte mensagem "Confirmar cancelamento de enturmação e mensalidades vinculadas ?".
+9. Usuário confirma a operação no sistema selecionando "OK".
+8. Sistema efetua o cancelamento da enturmação anterior do aluno.
+9. Sistema efetua o cancelamento das mensalidades vinculadas.
+10. Sistema informa a seguinte mensagem "Enturmação e mensalidades canceladas com sucesso!".
 8. Sistema exibe a tela de turmas já cadastradas.
 9. Usuário seleciona a nova turma.
-10. Sistema cadastra o Aluno na nova turma; de acordo com as regras: RN1, RN2.
+10. Sistema cadastra o Aluno na nova turma; conforme caso de uso [Enturmar Aluno](Enturmar-Aluno).
 11. Sistema exibe mensagem de sucesso "Aluno enturmado em nova Turma com sucesso".
 
 ### FLUXOS ALTERNATIVOS
