@@ -1,9 +1,7 @@
-# TITULO
+# Digitar Notas das Avaliações
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+O professor terá acesso para digitar as notas das avaliações no sistema.
 
 ### ATORES
 1. {ator 1}
