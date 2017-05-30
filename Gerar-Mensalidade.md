@@ -1,17 +1,14 @@
-# TITULO
+# GERAR MENSALIDADES
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+O sistema efetuará a geração de mensalidades do aluno enturmado.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretários.
+2. Funcionários Departamento Financeiro.
 
-## PRE CONDIÇÕES
-1. {pre condição 1}
+### PRE CONDIÇÕES
+1. [Aluno Enturmado.](Enturmar-Aluno)
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
