@@ -40,7 +40,7 @@ Efetuar a enturmação do aluno na turma.
 
  ### REGRAS DE NEGÓCIO
  **(RN1)** (Validar enturmação do aluno)
-- O sistema deve permitir enturmar o Aluno em uma unica turma por ano para disciplina e curso.
+- O sistema deve permitir enturmar o Aluno em uma única turma.
 
 **(RN2)** (Validar número de alunos)
 - O sistema não deve permitir enturmar o Aluno em uma turma cuja capacidade de 50 alunos já esteja completa. 
