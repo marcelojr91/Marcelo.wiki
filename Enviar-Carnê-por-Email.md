@@ -1,17 +1,16 @@
-# TITULO
+# ENVIAR CARNÊ POR EMAIL
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+Efetuar o envio do carnê das mensalidades do aluno no sistema.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretários.
+2. Funcionários Departamento Financeiro.
+3. Aluno.
+4. Responsável Financeiro.
 
 ## PRE CONDIÇÕES
-1. {pre condição 1}
+1. [Mensalidades.](gerar-mensalidades)
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
