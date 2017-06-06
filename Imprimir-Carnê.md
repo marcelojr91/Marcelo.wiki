@@ -10,7 +10,7 @@ Efetuar a impressão das mensalidades geradas no sistema.
 4. Responsável Financeiro.
 
 ## PRE CONDIÇÕES
-1. [Mensalidades.](Gerar-Mensalidades]
+1. [Mensalidades.](Gerar-Mensalidades)
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
