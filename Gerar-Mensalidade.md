@@ -1,7 +1,7 @@
 # GERAR MENSALIDADES
 
 ### DESCRIÇÃO
-O usuário poderá gerar as mensalidades do aluno enturmado no sistema.
+Efetuar a geração das mensalidades do aluno enturmado no sistema.
 
 ### ATORES
 1. Secretários.
