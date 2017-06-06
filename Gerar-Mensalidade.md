@@ -6,8 +6,6 @@ O usuário efetuará a geração de mensalidades do aluno enturmado no sistema.
 ### ATORES
 1. Secretários.
 2. Funcionários Departamento Financeiro.
-3. Aluno.
-4. Responsável Financeiro.
 
 ### PRE CONDIÇÕES
 1. [Aluno Enturmado.](Enturmar-Aluno)
