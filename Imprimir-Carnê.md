@@ -1,17 +1,16 @@
-# TITULO
+# IMPRIMIR CARNÊ
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+Efetuar a impressão das mensalidades geradas no sistema.
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. Secretário
+2. Funcionários Departamento Financeiro.
+3. Aluno.
+4. Responsável Financeiro.
 
 ## PRE CONDIÇÕES
-1. {pre condição 1}
+1. [Mensalidades.](Gerar-Mensalidades]
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
