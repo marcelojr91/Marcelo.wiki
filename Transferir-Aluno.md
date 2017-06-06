@@ -17,7 +17,7 @@ Efetuar a transferência do aluno para outra turma.
 3. Usuário seleciona turma em que Aluno está enturmado.
 4. Sistema exibe alunos enturmados.
 5. Usuário seleciona o Aluno desejado.
-6. Sistema exibe menu com opções: Cancelar Matrícula, Transferir Aluno, Efetuar envio de Carnê Por E-mail, Imprimir Mensalidades.
+6. Sistema exibe menu com opções: Cancelar Matrícula, Transferir Aluno, Efetuar envio de Carnê Por E-mail, Imprimir Carnê das Mensalidades.
 7. Usuário seleciona a opção "Transferir Aluno".
 8. Sistema exibe a seguinte mensagem "Confirmar cancelamento de enturmação e mensalidades vinculadas ?".
 9. Usuário confirma a operação no sistema selecionando "OK".
