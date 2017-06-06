@@ -25,13 +25,13 @@ Efetuar a impressão das mensalidades geradas no sistema.
 
 
 ### FLUXOS ALTERNATIVOS
-**(SEM FOLHA NA IMPRESSORA)
+**(SEM FOLHA NA IMPRESSORA)**
 1. Sistema valida regra de negócio RN1.
 2. Sistema exibe mensagem "Colocar folha na bandeja da impressora".
 
 
 ### ESTRUTURA DE DADOS
-**(Estrutura 1)
+**(IMPRIMIR CARNÊ)**
 1. NOME DA INSTITUIÇÃO.
 2. CNPJ DA INSTITUIÇÃO.
 3. DADOS BANCÁRIOS DA INSTITUIÇÃO.
@@ -41,5 +41,5 @@ Efetuar a impressão das mensalidades geradas no sistema.
 6. CURSO.
 
 ### REGRAS DE NEGÓCIO
-(RN1)(Validar se impressora possui folhas)
+**(RN1)**(Validar se impressora possui folhas)
 * O sistema deverá efetuar a conexão com software da impressora e verificar se há folha na mesma.
