@@ -32,8 +32,9 @@ O usuário poderá gerar as mensalidades do aluno enturmado no sistema.
 2. CNPJ DA INSTITUIÇÃO.
 3. DADOS BANCÁRIOS DA INSTITUIÇÃO.
 4. ALUNO.
-5. DATA.
-5. CURSO.
+5. RESPONSÁVEL FINANCEIRO.
+6. DATA.
+7. CURSO.
 
 ### REGRAS DE NEGÓCIO
 (RN1)(VALIDAR SE MENSALIDADES JÁ FORAM GERADAS)
