@@ -16,7 +16,7 @@ Efetuar o cadastro de alunos no sistema.
 4. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, IDADE, CPF, ENDEREÇO, SEXO.
 5. Usuário preenche os dados solicitados.
 6. Sistema cadastra novo aluno de acordo com a regra: RN1.
-7 Sistema exibe mensagem de sucesso "Aluno salvo com sucesso".
+7. Sistema exibe mensagem de sucesso "Aluno salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 **(Nome e CPF de aluno duplicado)**
