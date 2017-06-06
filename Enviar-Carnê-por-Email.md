@@ -10,7 +10,7 @@ Efetuar o envio do carnê das mensalidades do aluno no sistema.
 4. Responsável Financeiro.
 
 ## PRE CONDIÇÕES
-1. [Mensalidades.](gerar-mensalidades)
+1. [Mensalidades.](gerar-mensalidade)
 
 ### FLUXO PRINCIPAL
 1. {passo 1}
