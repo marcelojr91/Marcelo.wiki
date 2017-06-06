@@ -27,7 +27,7 @@ Efetuar o cadastro do Responsável financeiro do acadêmico.
 
 
 ### ESTRUTURA DE DADOS
-**RESPONSÁVEL ACADÊMICO**
+**(RESPONSÁVEL ACADÊMICO)**
 1. NOME.
 2. IDADE.
 3. CPF.
@@ -36,6 +36,7 @@ Efetuar o cadastro do Responsável financeiro do acadêmico.
 6. PROFISSÃO.
 7. ESTADO CIVIL.
 8. DADOS BANCÁRIOS.
+9. E-MAIL.
 
 ### REGRAS DE NEGÓCIO
 **(RN1)** (Validar o Nome e CPF do Responsável Acadêmico).
