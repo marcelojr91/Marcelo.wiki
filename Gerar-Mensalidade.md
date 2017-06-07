@@ -12,7 +12,7 @@ Efetuar a geração das mensalidades do aluno enturmado no sistema.
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o módulo Financeiro.
-2. Sistema exibe as seguintes opções: [Gerar Mensalidade](Gerar Mensalidade), [Imprimir Carnê](Imprimir Carnê), [Enviar Carnê por Email](Enviar Carnê por Email), [Consolidar Extrato Bancário](Consolidar Extrato Bancário), [Cancelar Mensalidade](Cancelar Mensalidade), [Efetuar Pagamento de Mensalidade](Efetuar Pagamento de Mensalidade), [Imprimir Recibo de Pagamento](Imprimir Recibo de Pagamento), [Negociar Mensalidades em Atraso](Negociar Mensalidades em Atraso), [Consultar Extrato Financeiro](Consultar Extrato Financeiro).
+2. Sistema exibe as seguintes opções: [Gerar Mensalidade](Gerar-Mensalidade), [Imprimir Carnê](Imprimir-Carnê), [Enviar Carnê por Email](Enviar-Carnê-por-Email), [Consolidar Extrato Bancário](Consolidar-Extrato-Bancário), [Cancelar Mensalidade](Cancelar-Mensalidade), [Efetuar Pagamento de Mensalidade](Efetuar-Pagamento-de-Mensalidade), [Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento), [Negociar Mensalidades em Atraso](Negociar-Mensalidades-Em-Atraso), [Consultar Extrato Financeiro](Consultar-Extrato-Financeiro).
 3. Usuário seleciona a opção "Gerar Mensalidades".
 4. Sistema exibe lista de Alunos e Responsáveis Financeiros.
 5. Usuário seleciona o aluno desejado.
