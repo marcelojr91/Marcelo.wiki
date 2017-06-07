@@ -10,13 +10,15 @@ Efetuar o cadastro dos Professores no sistema.
 1. [Disciplinas](Cadastrar-Disciplina).
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de Professores.
-2. Sistema exibe os professores já cadastrados.
-3. Usuário seleciona opção "Incluir".
-4. Sistema exibe a tela de cadastro de Professores, com os seguintes campos: NOME,ÁREA DE FORMAÇÃO, IDADE, CPF, ENDEREÇO, SEXO.
-5. Usuário preenche os dados solicitados.
-6. Sistema cadastra novo Professor de acordo com a regra: RN1.
-7. Sistema exibe mensagem de sucesso "Professor salvo com sucesso".
+1. Usuário acessa o módulo de cadastros.
+2. Sistema exibe as seguintes opções: [Cadastrar Alunos](Cadastrar-Aluno),[Cadastrar Responsável Financeiro](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
+3. Usuário acessa o cadastro de Professores.
+4. Sistema exibe os professores já cadastrados.
+5. Usuário seleciona opção "Incluir".
+6. Sistema exibe a tela de cadastro de Professores, com os seguintes campos: NOME,ÁREA DE FORMAÇÃO, IDADE, CPF, ENDEREÇO, SEXO.
+7. Usuário preenche os dados solicitados.
+8. Sistema cadastra novo Professor de acordo com a regra: RN1.
+9. Sistema exibe mensagem de sucesso "Professor salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 **(Nome e CPF de Professor duplicado)**
