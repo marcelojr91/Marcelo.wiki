@@ -1,7 +1,7 @@
 # Cadastrar Responsável
 
 ### DESCRIÇÃO
-Efetuar o cadastro do Responsável financeiro do acadêmico.
+Efetuar o cadastro do Responsável Financeiro do acadêmico.
 
 ### ATORES
 1. Secretário.
@@ -10,15 +10,17 @@ Efetuar o cadastro do Responsável financeiro do acadêmico.
 1. [Aluno](Cadastrar-Aluno).
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de alunos.
-2. Sistema exibe os alunos já cadastrados.
-3. Usuário seleciona o aluno desejado.
-4. Sistema exibe a tela de cadastro do aluno.
-5. Usuário seleciona opção "Incluir Responsável do Acadêmico".
-6. Sistema exibe a tela de cadastro de Responsável Acadêmico, com os seguintes campos: NOME, IDADE, CPF, ENDEREÇO, SEXO, PROFISSÃO, ESTADO CIVIL, DADOS BANCÁRIOS.
-7. Usuário preenche os dados solicitados.
-8. Sistema cadastra o Responsável do Acadêmico de acordo com a regra: RN1.
-9. Sistema exibe mensagem de sucesso "Responsável Acadêmico salvo com sucesso".
+1. Usuário acessa o módulo de cadastros.
+2. Sistema exibe as seguintes opções: [Cadastrar Alunos](Cadastrar-Aluno),[Cadastrar Responsável Financeiro](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
+3. Usuário acessa o cadastro de Responsável Financeiro.
+4. Sistema exibe os alunos já cadastrados no sistema.
+5. Usuário pesquisa o Aluno que deseja incluir o Responsável Financeiro.
+6. Sistema exibe a tela de cadastro do aluno.
+7. Usuário seleciona opção "Incluir Responsável do Acadêmico".
+8. Sistema exibe a tela de cadastro de Responsável Acadêmico, com os seguintes campos: NOME, IDADE, CPF, ENDEREÇO, SEXO, PROFISSÃO, ESTADO CIVIL, DADOS BANCÁRIOS.
+9. Usuário preenche os dados solicitados.
+10. Sistema cadastra o Responsável do Acadêmico de acordo com a regra: RN1.
+11. Sistema exibe mensagem de sucesso "Responsável Acadêmico salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 **(Nome e CPF de Responsável Acadêmico duplicado)**
