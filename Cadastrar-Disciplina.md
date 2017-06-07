@@ -10,13 +10,15 @@ Efetuar o cadastro de disciplinas no sistema.
 
 
 ### FLUXO PRINCIPAL
-1. Usuario acessa o cadastro de Disciplinas.
-2. Sistema exibe as Disciplinas já cadastradas.
-3. Usuário seleciona opção "Incluir".
-4. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, TURNO, CURSO.
-5. Usuário preenche os dados solicitados.
-6. Sistema cadastra nova turma de acordo com a regra: RN1.
-7 Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
+1. Usuário acessa o módulo de cadastros.
+2. Sistema exibe as seguintes opções: [Cadastrar Alunos](Cadastrar-Aluno),[Cadastrar Responsável Financeiro](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
+3. Usuário acessa o cadastro de Disciplinas.
+4. Sistema exibe as Disciplinas já cadastradas.
+5. Usuário seleciona opção "Incluir".
+6. Sistema exibe a tela de cadastro de disciplinas, com os seguintes campos: NOME, TURNO, CURSO.
+7. Usuário preenche os dados solicitados.
+8. Sistema cadastra nova turma de acordo com a regra: RN1.
+9. Sistema exibe mensagem de sucesso "Disciplina salva com sucesso"
 
 ### FLUXOS ALTERNATIVOS
 **(Nome da Disciplina duplicado)**
