@@ -11,13 +11,15 @@ Efetuar o cadastro de turmas no sistema
 2. [Disciplina](Cadastrar-Disciplina).
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de turmas.
-2. Sistema exibe as turmas já cadastradas.
-3. Usuário seleciona opção "Incluir"
-4. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA.
-5. Usuário preenche os dados solicitados.
-6. Sistema cadastra nova turma de acordo com as regras: RN1, RN2.
-7. Sistema exibe mensagem de sucesso "Turma salva com sucesso".
+1. Usuário acessa o módulo de cadastros.
+2. Sistema exibe as seguintes opções: [Cadastrar Alunos](Cadastrar-Aluno),[Cadastrar Responsável Financeiro](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
+3. Usuário acessa o cadastro de turmas.
+4. Sistema exibe as turmas já cadastradas.
+5. Usuário seleciona opção "Incluir"
+6. Sistema exibe a tela de cadastro de turmas, com os seguintes campos: NOME, TURNO, CURSO, DISCIPLINA.
+7. Usuário preenche os dados solicitados.
+8. Sistema cadastra nova turma de acordo com as regras: RN1, RN2.
+9. Sistema exibe mensagem de sucesso "Turma salva com sucesso".
 
 ### FLUXOS ALTERNATIVOS
  **(Nome da turma duplicado)**
