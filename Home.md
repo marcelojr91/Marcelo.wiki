@@ -17,7 +17,7 @@
 1. [Enturmar Aluno](https://github.com/marcelojr91/Marcelo/wiki/Enturmar-Aluno)
 2. [Transferir Aluno](https://github.com/marcelojr91/Marcelo/wiki/Transferir-Aluno)
 3. [Digitar Notas das Avaliações](https://github.com/marcelojr91/Marcelo/wiki/Digitar-Notas-das-Avaliações)
-4. [Notas dos Trabalhos](https://github.com/marcelojr91/Marcelo/wiki/Notas-dos-Trabalhos)
+4. [Digitar Notas dos Trabalhos](https://github.com/marcelojr91/Marcelo/wiki/Digitar-Notas-dos-Trabalhos)
 5. [Consultar Notas](https://github.com/marcelojr91/Marcelo/wiki/Consultar-Notas)
 6. [Consultar Agenda das Avaliações](https://github.com/marcelojr91/Marcelo/wiki/Consultar-Agenda-das-Avaliações)
 7. [Agendar Avaliação](https://github.com/marcelojr91/Marcelo/wiki/Agendar-Avaliação)
