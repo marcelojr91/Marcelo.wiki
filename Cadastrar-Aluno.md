@@ -12,13 +12,13 @@ Efetuar o cadastro de alunos no sistema.
 ### FLUXO PRINCIPAL
 1. Usuário acessa o módulo de cadastros.
 2. Sistema exibe as seguintes opções: [Cadastrar Alunos](Cadastrar-Aluno),[Cadastrar Responsável Financeiro](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
-1. Usuário acessa o cadastro de alunos.
-2. Sistema exibe os alunos já cadastrados.
-3. Usuário seleciona opção "Incluir".
-4. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, IDADE, CPF, ENDEREÇO, SEXO.
-5. Usuário preenche os dados solicitados.
-6. Sistema cadastra novo aluno de acordo com a regra: RN1.
-7. Sistema exibe mensagem de sucesso "Aluno salvo com sucesso".
+3. Usuário acessa o cadastro de alunos.
+4. Sistema exibe os alunos já cadastrados.
+5. Usuário seleciona opção "Incluir".
+6. Sistema exibe a tela de cadastro de alunos, com os seguintes campos: NOME, IDADE, CPF, ENDEREÇO, SEXO.
+7. Usuário preenche os dados solicitados.
+8. Sistema cadastra novo aluno de acordo com a regra: RN1.
+9. Sistema exibe mensagem de sucesso "Aluno salvo com sucesso".
 
 ### FLUXOS ALTERNATIVOS
 **(Nome e CPF de aluno duplicado)**
