@@ -10,6 +10,8 @@ Efetuar o cadastro de alunos no sistema.
 1. [Turma](Cadastrar-turma).
 
 ### FLUXO PRINCIPAL
+1. Usuário acessa o módulo de cadastros.
+2. Sistema exibe as seguintes opções: [Cadastrar-Aluno](Cadastrar-Aluno),[Cadastrar Responsável](Cadastrar-Responsável),[Cadastrar Professor](Cadastrar-Professor),[Cadastrar Disciplinas](Cadastrar-Disciplina),[Cadastrar Turma](Cadastrar-Turma).
 1. Usuário acessa o cadastro de alunos.
 2. Sistema exibe os alunos já cadastrados.
 3. Usuário seleciona opção "Incluir".
