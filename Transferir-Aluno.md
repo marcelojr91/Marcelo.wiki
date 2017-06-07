@@ -19,13 +19,12 @@ Efetuar a transferência do aluno para outra turma.
 5. Usuário seleciona o Aluno desejado.
 6. Sistema exibe a seguinte mensagem "Confirmar [Cancelamento das mensalidades](Cancelar-Mensalidade) e da enturmação ?".
 7. Usuário confirma a operação selecionando "OK".
-8. Sistema efetua o cancelamento da enturmação anterior do aluno conforme RN1.
+8. Sistema efetua o cancelamento da enturmação anterior do aluno.
 9. Sistema efetua o cancelamento das mensalidades vinculadas conforme caso de uso [Cancelar Mensalidades](Cancelar-Mensalidade).
-10. Sistema informa a seguinte mensagem "Enturmação e mensalidades canceladas com sucesso!".
-11. Sistema exibe a tela de turmas já cadastradas.
-12. Usuário seleciona a nova turma. 
-13. Sistema cadastra o Aluno na nova turma; conforme caso de uso [Enturmar Aluno](Enturmar-Aluno).
-14. Sistema exibe mensagem de sucesso "Aluno enturmado em nova Turma com sucesso".
+10. Sistema efetua a validação das RN1 e RN2.
+11. Sistema informa a seguinte mensagem "Enturmação e mensalidades canceladas com sucesso!".
+12. Sistema cadastra o Aluno na nova turma; conforme caso de uso [Enturmar Aluno](Enturmar-Aluno).
+
 
 ### FLUXOS ALTERNATIVOS
  **(Pendência Financeira)**
