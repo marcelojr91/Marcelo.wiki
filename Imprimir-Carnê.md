@@ -13,15 +13,15 @@ Efetuar a impressão das mensalidades geradas no sistema.
 1. [Mensalidades.](Gerar-Mensalidades)
 
 ### FLUXO PRINCIPAL
-1. Usuário acessa o cadastro de turmas.
-2. Sistema exibe as turmas já cadastradas.
-3. Usuário seleciona turma em que Aluno está enturmado.
-4. Sistema exibe alunos enturmados.
+1. Usuário acessa o módulo Financeiro.
+2. Sistema exibe as seguintes opções: [Gerar Mensalidade](Gerar-Mensalidade), [Imprimir Carnê](Imprimir-Carnê), [Enviar Carnê por Email](Enviar-Carnê-por-Email), [Consolidar Extrato Bancário](Consolidar-Extrato-Bancário), [Cancelar Mensalidade](Cancelar-Mensalidade), [Efetuar Pagamento de Mensalidade](Efetuar-Pagamento-de-Mensalidade), [Imprimir Recibo de Pagamento](Imprimir-Recibo-de-Pagamento), [Negociar Mensalidades em Atraso](Negociar-Mensalidades-Em-Atraso), [Consultar Extrato Financeiro](Consultar-Extrato-Financeiro).
+3. Usuário seleciona a opção "Imprimir Carnê".
+4. Sistema exibe lista de alunos.
 5. Usuário seleciona o Aluno desejado.
-6. Sistema exibe menu com opções: Cancelar Matrícula, Transferir Aluno, Efetuar envio de Carnê Por E-mail, Imprimir Carnê das Mensalidades.
-7. Usuário seleciona a opção "Imprimir Carnê das Mensalidades".
-8. Sistema cadastra novo aluno de acordo com a regra: RN1. 
-7. Sistema exibe mensagem de sucesso "Carnê impresso com sucesso".
+6. Sistema exibe a mensagem confirmando a opção "Confirmar a impressão do Carnê das Mensalidades ?".
+7. Usuário confirma selecionando "OK".
+8. Sistema efetua a validação da RN1. 
+9. Sistema exibe mensagem de sucesso "Carnê impresso com sucesso".
 
 
 ### FLUXOS ALTERNATIVOS
