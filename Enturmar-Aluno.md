@@ -12,9 +12,9 @@ Efetuar a enturmação do aluno na turma.
 
 ### FLUXO PRINCIPAL
 1. Usuário acessa o módulo Acadêmico.
-2. Sistema exibe as seguintes opções: [Enturmar Aluno](Enturmar-Aluno),[Transferir Aluno](Transferir-Aluno),[Digitar Notas das Avaliações](Digitar-Notas-das-Avaliações),[Digitar Notas dos Trabalhos](Digitar-Notas-dos-Trabalhos),[Consultar Notas](Consultar-Notas),[Consultar Agenda das Avaliações](Consultar-Agenda-das-Avaliações),[Agendar Avaliação](Agendar-Avaliação).
+2. Sistema exibe as seguintes opções: [Enturmar Aluno](Enturmar-Aluno), [Transferir Aluno](Transferir-Aluno), [Digitar Notas das Avaliações](Digitar-Notas-das-Avaliações), [Digitar Notas dos Trabalhos](Digitar-Notas-dos-Trabalhos), [Consultar Notas](Consultar-Notas), [Consultar Agenda das Avaliações](Consultar-Agenda-das-Avaliações), [Agendar Avaliação](Agendar-Avaliação).
 3. Usuário seleciona opção "Enturmar Aluno".
-4. Sistema exibe a tela de cadastro de Alunos.
+4. Sistema exibe a tela de Alunos cadastrados.
 5. Usuário seleciona o Aluno desejado.
 6. Sistema cadastra o Aluno na nova turma de acordo com as regras: RN1, RN2.
 7. Sistema exibe mensagem de sucesso: "Aluno enturmado com sucesso".
@@ -28,7 +28,7 @@ Efetuar a enturmação do aluno na turma.
 
 **(Limite Máximo de Alunos Ultrapassados)**
 1. Sistema valida regra de negócio RN2.
-2. Sistema exibe mensagem "Numeros de alunos ultrapassado, Enturmação Cancelada!".
+2. Sistema exibe mensagem "Números de alunos ultrapassado, Enturmação Cancelada!".
 
 ### ESTRUTURA DE DADOS
 **ENTURMAR ALUNO**
