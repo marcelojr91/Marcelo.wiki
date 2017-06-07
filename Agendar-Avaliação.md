@@ -1,20 +1,16 @@
-# TITULO
+# AGENDAR AVALIAÇÃO 
 
-### NOME 
-{nome}
 ### DESCRIÇÃO
-{descrição}
+Efetuar o agendamento das avaliações 
 
 ### ATORES
-1. {ator 1}
-2. {ator 2}
-3. {ator 3}
+1. [Professores](Cadastrar-Professor).
 
-## PRE CONDIÇÕES
-1. {pre condição 1}
+### PRE CONDIÇÕES
+1. [Turma](Cadastrar-Turma).
 
 ### FLUXO PRINCIPAL
-1. {passo 1}
+1. 
 2. {passo 2}
 3. {passo 3}
 
